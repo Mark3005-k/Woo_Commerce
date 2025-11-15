@@ -23,10 +23,11 @@
     </div>
         <div class="header_buttons">
             <button class="login_button">Log in</button>
-            <button class="get-started_button">Get started</button>
+            <button class="get-started_button start">Get started</button>
             <button class="search_button">
             <img src="img/icon-search.png" alt="search icon">
             </button>
+            <input class="src_btn dn" type="text">
         </div>
     </header>
 <main>
@@ -35,7 +36,7 @@
             <h1 class="hero_title ">Building exactly the eCommerce website you want.</h1>
             <p class="hero_subtitle">WooCommerce is a customizable, open-source eCommerce platform built on WordPress. Get started quickly and make your way.</p>
             <div class="hero_buttons">
-                <button class="New-Store">Start a New Store</button>
+                <button class="New-Store start">Start a New Store</button>
                 <p class="hero_buttons_text">or</p>
                 <a class="Customize" href="">Customize & Extend ›</a>
             </div>
@@ -125,12 +126,33 @@
         </div>
         <div class="support_box">
             <h1 class="support_text">WooCommerce - the most customizable eCommerce platform for building your online business. </h1>
-            <a class="support_btn" href="">GET STARTED</a>
+            <button class="support_btn start">GET STARTED</button>
         </div>
    
 
     </section>
 </main>
+
+<div class="dn reg ">
+<form class="reg_form" action="">
+    <h1 class="reg_title">register</h1>
+    <input class="reg_input" type="text" placeholder="Username">
+    <input class="reg_input" type="tel" placeholder="Phone">
+    <input class="reg_input" type="email" placeholder="Email">
+    <input class="reg_input" type="password" placeholder="Password">
+    <input class="reg_button" type="submit" value="Submit">
+</form>
+</div>
+
+<div class="dn log ">
+<form class="log_form" action="">
+    <h1 class="log_title">login</h1>
+    <input class="log_input" type="email" placeholder="Email">
+    <input class="log_input" type="password" placeholder="Password">
+    <input class="log_button" type="submit" value="Submit">
+</form>
+</div>
+
 <footer class="footer">
     <div class="footer_top">
         <div class="footer_box">
@@ -215,5 +237,6 @@
         <img class="footer_down_logo" src="img/img25.png" alt="">
     </div>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
